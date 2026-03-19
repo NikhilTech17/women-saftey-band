@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women Safety Alert Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Women Safety Alert Demo</h1>
+        </header>
+        
+        <main>
+            <div class="alert-card">
+                <!-- Band Connection Status -->
+                <div class="band-status" id="bandStatus">
+                    <div class="band-indicator">
+                        <span class="band-dot" id="bandDot"></span>
+                        <span class="band-text" id="bandText">Band Disconnected</span>
+                    </div>
+                    <button class="band-connect-btn" id="bandConnectBtn">Connect Band</button>
+                </div>
+                
+                <h2>Emergency Alert System</h2>
+                <p>Press the button below to trigger emergency alert</p>
+                
+                <!-- Demo Controls -->
+                <div class="demo-controls" id="demoControls" style="display: none;">
+                    <h3>Band Demo Controls</h3>
+                    <div class="demo-buttons">
+                        <button class="demo-btn" id="panicBtn">Simulate Panic</button>
+                        <button class="demo-btn" id="fallBtn">Simulate Fall</button>
+                        <button class="demo-btn" id="breakBtn">Simulate Break</button>
+                    </div>
+                </div>
+                
+                <button id="triggerBtn" class="trigger-button">
+                    🚨 Trigger Alert
+                </button>
+                <div class="status" id="status"></div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Prototype for SIH Women Safety Project</p>
+        </footer>
+    </div>
+
+    <!-- Popup Modal -->
+    <div id="alertModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <h3>⚠️ Emergency!</h3>
+                <p>Band broken / Panic detected</p>
+                <div class="loading" id="loadingDiv">
+                    <p>📍 Getting your location...</p>
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="band-simulator.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
